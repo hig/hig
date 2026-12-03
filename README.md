@@ -1,3 +1,3 @@
 # building.
 
-inquiries? @lscf on discord.
+If you have inquiries, @lscf on discord.
